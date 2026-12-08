@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Beleza com Deborah | Natura, Avon, O Boticário e mais</title>
+<meta name="claude:search" content="Site de uma revendedora de cosméticos. Reúne os links das lojas virtuais de Natura, Avon, O Boticário, Eudora, Quem Disse, Berenice? e OUI, além do Instagram. Visual em rosa e ameixa, com banner ilustrado de mulheres de vários tons de pele e botões coloridos para cada marca.">
+<meta name="description" content="Compre Natura, Avon, O Boticário, Eudora, Quem Disse, Berenice? e OUI com a Deborah. Acesse a loja de cada marca e acompanhe as novidades no Instagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF3F4; --surface:#FFFFFF; --ink:#2A1B29; --muted:#6B5868;
+  --plum:#4A2447; --blush:#F4D3DA; --gold:#B5833A; --line:#EAD6DB;
+  --on-plum:#FFF6F7;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#1D111C; --surface:#2A1A29; --ink:#F6E9EC; --muted:#C2A9B8;
+    --plum:#E9B8C6; --blush:#4A2447; --gold:#D9A85C; --line:#432A41;
+    --on-plum:#2A1B29;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1D111C; --surface:#2A1A29; --ink:#F6E9EC; --muted:#C2A9B8;
+  --plum:#E9B8C6; --blush:#4A2447; --gold:#D9A85C; --line:#432A41;
+  --on-plum:#2A1B29;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nunito Sans",system-ui,sans-serif;font-size:1.0625rem;line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+
+.hero{background:var(--blush);padding:4rem 0 3.5rem}
+.hero h1{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(2.6rem,9vw,5rem);line-height:1.02;margin:0 0 1rem;color:var(--plum);letter-spacing:-.01em}
+.hero p{max-width:34rem;margin:0 0 1.75rem;font-size:1.15rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.85rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--plum)}
+.btn.main{background:var(--plum);color:var(--on-plum)}
+.btn.alt{color:var(--plum)}
+.btn:hover{opacity:.88}
+
+section{padding:3.5rem 0 0}
+h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(1.8rem,5vw,2.4rem);margin:0 0 .5rem;color:var(--plum)}
+.lead{color:var(--muted);margin:0 0 1.75rem;max-width:36rem}
+
+.banner{background:#4A2447;border-radius:1.5rem;padding:2rem 1rem 1rem;color:#FFF6F7;overflow:hidden}
+.banner .bn{padding:0 .75rem 1rem;max-width:36rem}
+.banner h2{color:#FFF6F7;margin:0 0 .4rem}
+.banner p{margin:0}
+.banner svg{display:block;width:100%;height:auto;max-width:100%}
+.stores{list-style:none;margin:0;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:.35rem;min-height:12rem;padding:1.4rem;border-radius:1.5rem;overflow:hidden;text-decoration:none;color:#fff;background:linear-gradient(145deg,var(--c1),var(--c2));box-shadow:0 10px 24px -14px var(--c2);transition:transform .2s ease,box-shadow .2s ease}
+.tile::after{content:"";position:absolute;right:-2.5rem;top:-2.5rem;width:9rem;height:9rem;border-radius:50%;background:rgba(255,255,255,.14)}
+.tile .ini{position:absolute;right:1.1rem;top:-.4rem;font-family:"DM Serif Display",Georgia,serif;font-size:6.5rem;line-height:1;opacity:.28;z-index:1}
+.tile strong{position:relative;z-index:2;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.6rem;line-height:1.1}
+.tile .tag{position:relative;z-index:2;font-size:.95rem;opacity:.95}
+.tile .go{position:relative;z-index:2;align-self:flex-start;margin-top:.6rem;color:var(--c2);background:#fff;border:0;padding:.5rem 1.1rem;font-weight:700;transition:transform .2s ease}
+.tile:hover{transform:translateY(-5px);box-shadow:0 18px 28px -14px var(--c2)}
+.tile:hover .go{transform:translateX(4px)}
+.tile.all{grid-column:1/-1;min-height:9rem;border:2px solid var(--gold)}
+@media (prefers-reduced-motion:reduce){.tile,.tile .go{transition:none}.tile:hover,.tile:hover .go{transform:none}}
+
+.insta{margin-top:3.5rem;background:var(--plum);color:var(--on-plum);border-radius:1.5rem;padding:2.25rem 1.75rem}
+.insta h2{color:var(--on-plum)}
+.insta p{margin:0 0 1.5rem;max-width:34rem}
+.insta .btn{background:var(--on-plum);color:var(--plum);border-color:var(--on-plum)}
+
+footer{padding:3rem 0 3rem;color:var(--muted);font-size:.92rem}
+@media (max-width:30rem){
+  .hero{padding:3rem 0 2.75rem}
+  .go{padding:.35rem .8rem}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>Beleza com Deborah</h1>
+    <p>Natura, Avon, O Boticário e outras marcas que você ama, num só lugar. Escolha a loja e faça seu pedido com a Deborah.</p>
+    <div class="btns">
+      <a class="btn main" href="#lojas">Ver as lojas</a>
+      <a class="btn alt" href="https://www.instagram.com/belezacomdeborah/" target="_blank" rel="noopener">Seguir no Instagram</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="banner" aria-labelledby="bt">
+    <div class="bn"><h2 id="bt">Beleza para todas</h2><p>Maquiagem, perfume e cuidados com a pele para cada tom, cada estilo e cada rotina.</p></div>
+    <svg viewBox="0 0 1000 300" role="img" aria-label="Ilustração de cinco mulheres de tons de pele diferentes se maquiando e cuidando da pele" xmlns="http://www.w3.org/2000/svg"><clipPath id="c0"><circle cx="100" cy="150" r="105"/></clipPath><g clip-path="url(#c0)"><circle cx="100" cy="150" r="105" fill="#F4D3DA"/><ellipse cx="100" cy="150" rx="64" ry="90" fill="#6B3E26"/><path d="M10 300Q15 218 100 208Q185 218 190 300Z" fill="#4A2447"/><rect x="86" y="168" width="28" height="44" fill="#F6D5BE"/><ellipse cx="100" cy="130" rx="46" ry="55" fill="#F6D5BE"/><path d="M52 125Q48 62 100 66Q152 62 148 125Q126 94 100 94Q74 94 52 125Z" fill="#6B3E26"/><circle cx="72" cy="143" r="9" fill="#DE6F8E" opacity=".3"/><circle cx="128" cy="143" r="9" fill="#DE6F8E" opacity=".3"/><path d="M75 127q9 7 18 0M107 127q9 7 18 0" stroke="#2A1B29" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M87 154Q100 163 113 154Q100 148 87 154Z" fill="#B3234F"/><line x1="142" y1="162" x2="178" y2="235" stroke="#F6D5BE" stroke-width="14" stroke-linecap="round"/><rect x="133" y="128" width="13" height="34" rx="2" fill="#C9964C"/><rect x="134" y="112" width="11" height="18" rx="3" fill="#C2185B"/><circle cx="140" cy="164" r="11" fill="#F6D5BE"/></g><clipPath id="c1"><circle cx="300" cy="150" r="105"/></clipPath><g clip-path="url(#c1)"><circle cx="300" cy="150" r="105" fill="#DCE5D8"/><circle cx="242" cy="125" r="24" fill="#1E1216"/><circle cx="245" cy="107" r="24" fill="#1E1216"/><circle cx="253" cy="91" r="24" fill="#1E1216"/><circle cx="266" cy="78" r="24" fill="#1E1216"/><circle cx="282" cy="70" r="24" fill="#1E1216"/><circle cx="300" cy="67" r="24" fill="#1E1216"/><circle cx="318" cy="70" r="24" fill="#1E1216"/><circle cx="334" cy="78" r="24" fill="#1E1216"/><circle cx="347" cy="91" r="24" fill="#1E1216"/><circle cx="355" cy="107" r="24" fill="#1E1216"/><circle cx="358" cy="125" r="24" fill="#1E1216"/><circle cx="300" cy="80" r="30" fill="#1E1216"/><circle cx="240" cy="140" r="22" fill="#1E1216"/><circle cx="360" cy="140" r="22" fill="#1E1216"/><path d="M210 300Q215 218 300 208Q385 218 390 300Z" fill="#C9964C"/><rect x="286" y="168" width="28" height="44" fill="#5B3A29"/><ellipse cx="300" cy="130" rx="46" ry="55" fill="#5B3A29"/><path d="M252 125Q248 62 300 66Q352 62 348 125Q326 94 300 94Q274 94 252 125Z" fill="#1E1216"/><circle cx="272" cy="143" r="9" fill="#DE6F8E" opacity=".3"/><circle cx="328" cy="143" r="9" fill="#DE6F8E" opacity=".3"/><path d="M275 127q9 7 18 0M307 127q9 7 18 0" stroke="#2A1B29" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M287 154Q300 163 313 154Q300 148 287 154Z" fill="#B3234F"/><line x1="372" y1="215" x2="336" y2="148" stroke="#5B3A29" stroke-width="14" stroke-linecap="round"/><line x1="366" y1="200" x2="332" y2="140" stroke="#C9964C" stroke-width="5" stroke-linecap="round"/><ellipse cx="330" cy="136" rx="9" ry="14" transform="rotate(30 330 136)" fill="#F2A7B8"/><circle cx="362" cy="196" r="11" fill="#5B3A29"/></g><clipPath id="c2"><circle cx="500" cy="150" r="105"/></clipPath><g clip-path="url(#c2)"><circle cx="500" cy="150" r="105" fill="#FBE4D0"/><circle cx="500" cy="58" r="26" fill="#2A1B29"/><path d="M410 300Q415 218 500 208Q585 218 590 300Z" fill="#DE96AA"/><rect x="486" y="168" width="28" height="44" fill="#D9A27A"/><ellipse cx="500" cy="130" rx="46" ry="55" fill="#D9A27A"/><path d="M452 125Q448 62 500 66Q552 62 548 125Q526 94 500 94Q474 94 452 125Z" fill="#2A1B29"/><ellipse cx="500" cy="136" rx="42" ry="50" fill="#BFD8B8"/><ellipse cx="483" cy="127" rx="10" ry="6" fill="#D9A27A"/><ellipse cx="517" cy="127" rx="10" ry="6" fill="#D9A27A"/><ellipse cx="500" cy="155" rx="13" ry="7" fill="#D9A27A"/><circle cx="472" cy="143" r="9" fill="#DE6F8E" opacity=".3"/><circle cx="528" cy="143" r="9" fill="#DE6F8E" opacity=".3"/><path d="M475 127q9 7 18 0M507 127q9 7 18 0" stroke="#2A1B29" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M487 154Q500 163 513 154Q500 148 487 154Z" fill="#B3234F"/></g><clipPath id="c3"><circle cx="700" cy="150" r="105"/></clipPath><g clip-path="url(#c3)"><circle cx="700" cy="150" r="105" fill="#E7D6EE"/><ellipse cx="700" cy="120" rx="55" ry="60" fill="#2A1B29"/><path d="M610 300Q615 218 700 208Q785 218 790 300Z" fill="#4A2447"/><rect x="686" y="168" width="28" height="44" fill="#8A5535"/><ellipse cx="700" cy="130" rx="46" ry="55" fill="#8A5535"/><path d="M652 125Q648 62 700 66Q752 62 748 125Q726 94 700 94Q674 94 652 125Z" fill="#2A1B29"/><circle cx="672" cy="143" r="9" fill="#DE6F8E" opacity=".3"/><circle cx="728" cy="143" r="9" fill="#DE6F8E" opacity=".3"/><path d="M675 127q9 7 18 0M707 127q9 7 18 0" stroke="#2A1B29" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M687 154Q700 163 713 154Q700 148 687 154Z" fill="#B3234F"/><line x1="752" y1="104" x2="786" y2="215" stroke="#8A5535" stroke-width="14" stroke-linecap="round"/><rect x="742" y="88" width="20" height="28" rx="4" fill="#D9A85C"/><rect x="745" y="74" width="14" height="16" rx="7" fill="#4A2447"/><rect x="750" y="116" width="4" height="22" fill="#fff" opacity=".85"/><circle cx="752" cy="147" r="4.5" fill="#8FD0E8"/><circle cx="752" cy="104" r="11" fill="#8A5535"/></g><clipPath id="c4"><circle cx="900" cy="150" r="105"/></clipPath><g clip-path="url(#c4)"><circle cx="900" cy="150" r="105" fill="#CFE3EA"/><path d="M810 300Q815 218 900 208Q985 218 990 300Z" fill="#F4D3DA"/><rect x="886" y="168" width="28" height="44" fill="#EDBF98"/><ellipse cx="900" cy="130" rx="46" ry="55" fill="#EDBF98"/><ellipse cx="900" cy="86" rx="52" ry="32" fill="#FFF6F7"/><path d="M856 92Q900 108 944 92" stroke="#DE96AA" stroke-width="6" fill="none"/><circle cx="872" cy="143" r="9" fill="#DE6F8E" opacity=".3"/><circle cx="928" cy="143" r="9" fill="#DE6F8E" opacity=".3"/><path d="M875 127q9 7 18 0M907 127q9 7 18 0" stroke="#2A1B29" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M887 154Q900 163 913 154Q900 148 887 154Z" fill="#B3234F"/><circle cx="878" cy="140" r="5" fill="#fff"/><circle cx="922" cy="140" r="5" fill="#fff"/><circle cx="900" cy="116" r="5" fill="#fff"/><rect x="940" y="218" width="40" height="26" rx="6" fill="#FFF6F7" stroke="#C9964C" stroke-width="3"/><circle cx="960" cy="216" r="11" fill="#EDBF98"/></g></svg>
+  </section>
+
+  <section id="lojas">
+    <h2>Minhas lojas</h2>
+    <p class="lead">Cada link abre a loja virtual da marca, já com a Deborah como sua consultora.</p>
+    <ul class="stores">
+      <li><a class="tile" style="--c1:#D9691A;--c2:#A8420B" href="https://www.minhaloja.natura.com/consultoria/belezacomdeborah" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">N</span><strong>Natura e Avon</strong><span class="tag">Perfumaria, cuidados com a pele, corpo e cabelos</span><span class="go">Abrir loja</span></a></li>
+      <li><a class="tile" style="--c1:#1C8A5B;--c2:#0B5A3A" href="https://minhaloja.boticario.com.br/redirect/623062/?origin=boticario&amp;utm_source=portal_bot&amp;utm_medium=catalogos-dos-ciclos/ciclo-atual" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">B</span><strong>O Boticário</strong><span class="tag">Perfumes, maquiagem e presentes</span><span class="go">Abrir loja</span></a></li>
+      <li><a class="tile" style="--c1:#D02468;--c2:#8E0F42" href="https://minhaloja.eudora.com.br/redirect/623062/?origin=boticario&amp;utm_source=portal_bot&amp;utm_medium=catalogos-dos-ciclos/ciclo-atual" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">E</span><strong>Eudora</strong><span class="tag">Perfumaria, maquiagem e cuidados diários</span><span class="go">Abrir loja</span></a></li>
+      <li><a class="tile" style="--c1:#E0338F;--c2:#A3125F" href="https://minhaloja.quemdisseberenice.com.br/redirect/623062/?origin=boticario&amp;utm_source=portal_bot&amp;utm_medium=catalogos-dos-ciclos/ciclo-atual" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">Q</span><strong>Quem Disse, Berenice?</strong><span class="tag">Maquiagem e skincare</span><span class="go">Abrir loja</span></a></li>
+      <li><a class="tile" style="--c1:#3B55A8;--c2:#1E2F6E" href="https://minhaloja.ouiparis.com/redirect/623062/?origin=boticario&amp;utm_source=portal_bot&amp;utm_medium=catalogos-dos-ciclos/ciclo-atual" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">O</span><strong>OUI</strong><span class="tag">Perfumes inspirados na elegância de Paris</span><span class="go">Abrir loja</span></a></li>
+      <li><a class="tile all" style="--c1:#6A3366;--c2:#3A1738" href="https://minhaloja.grupoboticario.com.br/deborah-v?utm_source=portal_bot&amp;utm_medium=catalogos-dos-ciclos" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">G</span><strong>Todas as marcas do Grupo Boticário</strong><span class="tag">Um só carrinho para O Boticário, Eudora, Quem Disse, Berenice? e OUI</span><span class="go">Abrir loja</span></a></li>
+    </ul>
+  </section>
+
+  <section class="insta" id="instagram" style="padding:2.25rem 1.75rem">
+    <h2>Novidades no Instagram</h2>
+    <p>Lançamentos, promoções e dicas de uso são publicados em @belezacomdeborah. Siga para não perder nada.</p>
+    <a class="btn" href="https://www.instagram.com/belezacomdeborah/" target="_blank" rel="noopener">Abrir @belezacomdeborah</a>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>© Beleza com Deborah. Revendedora independente. As compras são finalizadas nos sites oficiais de cada marca.</p>
+</footer>
+</body>
+</html>
